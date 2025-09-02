@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo2"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Viste a tu Personaje"
+            android:textSize="40sp"
+            android:textStyle="bold"
+            android:textColor="@color/material_dynamic_neutral0"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="8dp">
+
+            <FrameLayout
+                android:id="@+id/framePersonaje"
+                android:layout_width="350dp"
+                android:layout_height="350dp">
+
+                <ImageView
+                    android:id="@+id/imgPersonaje"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/personaje_normal"/>
+
+                <ImageView
+                    android:id="@+id/imgPrenda1"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/guantes"
+                    android:visibility="gone"/>
+
+                <ImageView
+                    android:id="@+id/imgPrenda2"
+                    android:layout_width="350dp"
+                    android:layout_height="350dp"
+                    android:layout_gravity="center_horizontal|top"
+                    android:src="@drawable/zapatos"
+                    android:layout_marginTop="11dp"
+                    android:layout_marginEnd="10dp"
+                    android:visibility="gone"/>
+
+                <ImageView
+                    android:id="@+id/imgPrenda3"
+                    android:layout_width="95dp"
+                    android:layout_height="95dp"
+                    android:src="@drawable/sombrero"
+                    android:layout_marginBottom="105dp"
+                    android:layout_marginStart="90dp"
+                    android:rotation="348"
+                    android:visibility="gone"/>
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Elige la Prenda a poner"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:layout_marginBottom="12dp"/>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnPrenda1"
+                            android:layout_width="200dp"
+                            android:layout_height="60dp"
+                            android:background="@drawable/btn_prenda_1"
+                            android:text="@string/btn_prenda_1"
+                            android:textColor="@color/white"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp"/>
+
+                        <LinearLayout
+                            android:id="@+id/llCarga1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:gravity="center_horizontal"
+                            android:layout_marginStart="5dp"
+                            android:visibility="gone">
+
+                            <ProgressBar
+                                android:id="@+id/progBarPrenda1"
+                                style="@android:style/Widget.ProgressBar.Small"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:max="100"
+                                android:progress="0"/>
+
+                            <TextView
+                                android:id="@+id/tvProgress"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/tvDescripcion"
+                                android:textSize="14sp"
+                                android:textColor="@color/white"
+                                android:textStyle="bold"
+                                android:layout_marginTop="4dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnPrenda2"
+                            android:layout_width="200dp"
+                            android:layout_height="60dp"
+                            android:background="@drawable/btn_prenda_1"
+                            android:text="@string/btn_prenda_2"
+                            android:textColor="@color/white"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp"/>
+
+                        <LinearLayout
+                            android:id="@+id/llCarga2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:gravity="center_horizontal"
+                            android:layout_marginStart="5dp"
+                            android:visibility="gone">
+
+                            <ProgressBar
+                                android:id="@+id/progBarPrenda2"
+                                style="@android:style/Widget.ProgressBar.Small"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:max="100"
+                                android:progress="0"/>
+
+                            <TextView
+                                android:id="@+id/tvProgress2"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/tvDescripcion"
+                                android:textSize="14sp"
+                                android:textColor="@color/white"
+                                android:textStyle="bold"
+                                android:layout_marginTop="4dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <androidx.appcompat.widget.AppCompatButton
+                            android:id="@+id/btnPrenda3"
+                            android:layout_width="200dp"
+                            android:layout_height="60dp"
+                            android:background="@drawable/btn_prenda_1"
+                            android:text="@string/btn_prenda_3"
+                            android:textColor="@color/white"
+                            android:textStyle="bold"
+                            android:layout_marginBottom="8dp"/>
+
+                        <LinearLayout
+                            android:id="@+id/llCarga3"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:gravity="center_horizontal"
+                            android:layout_marginStart="5dp"
+                            android:visibility="gone">
+
+                            <ProgressBar
+                                android:id="@+id/progBarPrenda3"
+                                style="@android:style/Widget.ProgressBar.Small"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:max="100"
+                                android:progress="0"/>
+
+                            <TextView
+                                android:id="@+id/tvProgress3"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/tvDescripcion"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:textColor="@color/white"
+                                android:layout_marginTop="4dp"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

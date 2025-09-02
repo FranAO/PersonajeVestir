@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">PersonajeVestir</string>
+    <string name="btn_prenda_1"></string>
+    <string name="btn_prenda_2"></string>
+    <string name="btn_prenda_3"></string>
+    <string name="tvDescripcion"></string>
+    <string name="tv_iniciando_descarga">Iniciando la descarga en breve...</string>
+    <string name="descarga_completa">Descarga Completa</string>
+</resources>
